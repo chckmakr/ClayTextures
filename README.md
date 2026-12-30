@@ -7,7 +7,7 @@ A Gorilla Tag PC mod that turns gorilla fur and tag textures into big flat block
 ## Install
 
 1. Install [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) for Gorilla Tag on PC.
-2. Download `build/ClayTextures.dll` and put it in `Gorilla Tag\BepInEx\plugins`.
+2. Download `ClayTextures.dll` from [Releases](../../releases/latest) and put it in `Gorilla Tag\BepInEx\plugins`.
 3. Start the game.
 
 ## Build it yourself
